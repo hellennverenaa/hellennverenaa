@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:050505,50:6d28d9,100:a855f7&text=HELLEN%20VERENA&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=900&lines=Ol%C3%A1,+eu+sou+a+Hellen!+%F0%9F%91%8B;Desenvolvedora+Front-End+%26+Automa%C3%A7%C3%A3o;Otimizando+a+ind%C3%BAstria+com+c%C3%B3digo;Vue.js+%7C+Node.js+%7C+Apps+Script"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=900&lines=Ol%C3%A1,+eu+sou+a+Hellen!+%F0%9F%91%8B;Desenvolvedora+de+Software+e+Automa%C3%A7%C3%A3o;Vue+3+%7C+Tailwind+CSS+%7C+React+Native;Node.js+%7C+Express+%7C+Apps+Script;PostgreSQL+%7C+Prisma+%7C+TypeORM"/>
 
 </div>
 
@@ -10,11 +10,11 @@
 
 ## 👩‍💻 Sobre Mim
 
-Transformo regras de negócio complexas e processos manuais do chão de fábrica em interfaces rápidas, intuitivas e automatizadas. Atualmente, atuo na indústria desenvolvendo dashboards, integrações de hardware (tablets e QR Code) e sistemas web focados em logística e controle de consumo.
+Transformo regras de negócio complexas e processos manuais do chão de fábrica em interfaces rápidas, intuitivas e automatizadas. Atualmente, atuo na indústria desenvolvendo sistemas Full Stack, dashboards corporativos e integrações de hardware focados em logística, testes e controle de consumo.
 
 - 🎓 Graduanda em Sistemas de Informação
-- 🏭 Foco em digitalização, redução de desperdícios e automação de processos
-- 💻 Explorando o ecossistema JavaScript (Vue.js e Node.js) e arquitetura de dados
+- 🏭 Foco em digitalização, ERPs internos e automação de processos industriais
+- 💻 Explorando ecossistemas modernos de JavaScript/TypeScript, ORMs e arquitetura de dados
 
 ---
 
@@ -22,7 +22,7 @@ Transformo regras de negócio complexas e processos manuais do chão de fábrica
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,vue,tailwind,nodejs,python,java,postgres,prisma,docker,git,github,figma,vscode,notion,obsidian&perline=8"/>
+<img src="https://skillicons.dev/icons?i=js,vue,tailwind,nodejs,express,python,java,postgres,prisma,docker,git,github,figma,vscode,notion,obsidian&perline=8"/>
 
 </div>
 
@@ -32,11 +32,11 @@ Transformo regras de negócio complexas e processos manuais do chão de fábrica
 
 | Projeto | Descrição Técnica |
 |---|---|
-| ✂️ **SobraCorte** | Aplicação web completa para gestão de resíduos têxteis e ativos (Vue.js 3, Node.js, PostgreSQL e Prisma ORM). |
+| 🏭 **ERP - Testes de Produção** | Sistema para modelagem e gestão de testes produtivos (Node.js, Express, TypeORM e PostgreSQL). |
+| ✂️ **SobraCorte** | Aplicação web completa para gestão de resíduos têxteis e ativos (Vue.js 3, Tailwind, Prisma ORM e PostgreSQL). |
 | 📱 **Portal Almoxarifado** | Dashboard responsivo para tablets, digitalizando auditorias cíclicas de estoque em tempo real. |
 | ⚡ **Sistema SIC** | Automação em Google Apps Script para painéis operacionais via integração de QR Code fabril e e-mails. |
 | 🧵 **Projeto SCALE** | Modelagem de arquitetura e sistema voltado para o planejamento de consumo logístico. |
-| 🎉 **Dendê Eventos** | API construída academicamente em Java focando em mapeamento JDBC e regras de negócio. |
 
 ---
 
