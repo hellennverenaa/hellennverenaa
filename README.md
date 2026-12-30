@@ -39,6 +39,7 @@ Sou graduanda em Sistemas de Informação e desenvolvedora de software. Trabalho
 | 💜 **Vellen Web** | Empreendedorismo digital e soluções web com a marca Vellen. |
 | 🧭 **Central Web (Hellen OS)** | Sistema autoral de organização pessoal e produtividade. [Repositório](https://github.com/hellennverenaa/central-web) |
 | 💌 **Convite Demo** | Demonstração comercial de convites digitais interativos. [Repositório](https://github.com/hellennverenaa/convite-demo) |
+| 💍 **Convite Casamento** | Convite digital interativo comercial, entregue e utilizado em um casamento real, com divulgação autorizada. [Repositório](https://github.com/hellennverenaa/convite-casamento-portfolio) |
 | 🎓 **MecaniQA API** | Projeto acadêmico de backend finalizado, desenvolvido com Java e Spring Boot. [Repositório](https://github.com/hellennverenaa/mecaniQA-api-sao-luiz) |
 | 🌐 **Portfólio profissional** | Site publicado na Vercel. [hellendev.vercel.app](https://hellendev.vercel.app/) |
 
